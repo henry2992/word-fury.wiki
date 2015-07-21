@@ -8,4 +8,4 @@ If you want to be a contributor, check out the [Developer Documentation](https:/
 
 You can also find more information at our website: http://wordfury.org/
 
-Check out the version history and planned features
+Check out the [version history](https://github.com/henry2992/word-fury/wiki/Version-Release) and [planned features](https://github.com/henry2992/word-fury/wiki/Planned-Features).
