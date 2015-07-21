@@ -1,5 +1,6 @@
-**Welcome**
-Welcome to the wiki for Word Fury, the open source fast paced typing game made with Phaser and HTML5.
+### **Welcome**
+
+Welcome to the wiki for [Word Fury](www.wordfury.org), the open source fast paced typing game made with [Phaser](www.phaser.io) and HTML5.
 
 If you just want to know how to play, check out the User Documentation.
 
